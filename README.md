@@ -15,6 +15,7 @@
 <br>
 
 > Certification
+- 정보처리기사
 - SQL 개발자(SQLD)
 - 데이터분석 준전문가(ADsP)
 - GTQ 1급
