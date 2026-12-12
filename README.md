@@ -2,7 +2,7 @@
 
 ## 🍊 About Me
 > Education
-- <img src="https://i.namu.wiki/i/z-yNs5UIyDmkFsOXtt7O_NkbQV3SrwztT5ElFmDL0aZeE-OHONSVkNhBfsTHlwhMlsQJVyBNOtNGAyWjdw4Bbw.svg" width="20" height="20"> Hankuk University of Foreign Studies, EICC(영어통번역학과) / AI융합전공(Software&AI)
+- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB7WFkcZHPEEM1sAFS5tN8UiwgEvdXIDg4ZDYo31Nbxw&s=10" width="20" height="20"> Hankuk University of Foreign Studies, EICC(영어통번역학과) / AI융합전공(Software&AI)
 
 <br>
 
